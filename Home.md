@@ -1,1 +1,2 @@
-# Welcome to the GearonArsenalMod wiki!
+# Gearon Arsenal Wiki
+
