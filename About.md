@@ -12,11 +12,11 @@ and others
 
 in this mod too, exist the rework in Tridents to a magic weapon, after realizing that it are not used much, I improved them for another style of play, each attack will be able to hit with the trident itself but also each attack will release a projectile that if it has contact with water, it becomes more powerful
 
-more content for the game:
-new ore
-new NPC
-new Weapons
-new Mini-Boss
-new Armors
-new Enemies
+**more content for the game:**
+* new ore
+* new NPC
+* new Weapons
+* new Mini-Boss
+* new Armors
+* new Enemies
 
