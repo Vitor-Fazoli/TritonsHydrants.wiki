@@ -1,3 +1,2 @@
-# Welcome to the DevilsWarehouse wiki!
+# Devil's Warehouse Wiki
 
-were you can see the most guides to learn more about the new contents 
