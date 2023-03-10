@@ -1,8 +1,8 @@
-# Gearon Arsenal Wiki
+# Devil's Warehouse
 
 _this wiki is incomplete_
 
-The Gearon Arsenal is a mod of content different of others, adding the artifacts.
+The Devil's Warehouse is a mod of content different of others, adding the artifacts.
 
 Artifacts are a class of accessories for change your game style, for example:
 * **Witch Mask:** make your mana cost convert to your life and increased your regeneration, it makes you don't need more mana. plus it has several other effects to help balance spells
